@@ -1,0 +1,158 @@
+{
+  "berkas": [
+    {
+      "kode": "F1",
+      "format": "xlsx",
+      "blok": [
+        "ARG",
+        "DES"
+      ]
+    },
+    {
+      "kode": "F2",
+      "format": "csv",
+      "blok": [
+        "ARG"
+      ]
+    },
+    {
+      "kode": "F3",
+      "format": "xlsx",
+      "blok": [
+        "ARG",
+        "DES"
+      ]
+    },
+    {
+      "kode": "F4",
+      "format": "xlsx",
+      "blok": [
+        "ARG",
+        "DES"
+      ]
+    },
+    {
+      "kode": "F5",
+      "format": "xlsx",
+      "blok": [
+        "ARG",
+        "DES"
+      ]
+    },
+    {
+      "kode": "F6",
+      "format": "xlsx",
+      "blok": [
+        "ARG",
+        "DES"
+      ]
+    },
+    {
+      "kode": "F7",
+      "format": "xlsx",
+      "blok": [
+        "ARG",
+        "DES"
+      ]
+    },
+    {
+      "kode": "F8",
+      "format": "xlsx",
+      "blok": [
+        "ARG",
+        "DES"
+      ]
+    }
+  ],
+  "kolom_kosong": [],
+  "kolom_kembar": [
+    [
+      "F4-R2",
+      "F4-R1",
+      "Argumentative"
+    ],
+    [
+      "F4-R2",
+      "F4-R1",
+      "Descriptive"
+    ],
+    [
+      "F4-R3",
+      "F4-R1",
+      "Argumentative"
+    ],
+    [
+      "F4-R3",
+      "F4-R1",
+      "Descriptive"
+    ],
+    [
+      "F6-R1",
+      "F4-R1",
+      "Argumentative"
+    ],
+    [
+      "F6-R1",
+      "F4-R1",
+      "Descriptive"
+    ],
+    [
+      "F6-R2",
+      "F4-R1",
+      "Argumentative"
+    ],
+    [
+      "F6-R2",
+      "F4-R1",
+      "Descriptive"
+    ],
+    [
+      "F6-R3",
+      "F4-R1",
+      "Argumentative"
+    ],
+    [
+      "F6-R3",
+      "F4-R1",
+      "Descriptive"
+    ],
+    [
+      "F7-R1",
+      "F4-R1",
+      "Argumentative"
+    ],
+    [
+      "F7-R1",
+      "F4-R1",
+      "Descriptive"
+    ],
+    [
+      "F7-R2",
+      "F4-R1",
+      "Argumentative"
+    ],
+    [
+      "F7-R2",
+      "F4-R1",
+      "Descriptive"
+    ],
+    [
+      "F7-R3",
+      "F4-R1",
+      "Argumentative"
+    ],
+    [
+      "F7-R3",
+      "F4-R1",
+      "Descriptive"
+    ]
+  ],
+  "jumlah_jawaban": 3213,
+  "jumlah_soal": 28,
+  "jawaban_per_jenis": {
+    "Descriptive": 1627,
+    "Argumentative": 1586
+  },
+  "baris_skor": 72231,
+  "kolom_penilai": 24
+}
